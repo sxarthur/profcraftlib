@@ -1,0 +1,17 @@
+## Interface: 120000
+## Title: ProfCraftLib
+## Notes: Profession and recipe snapshot library for account-wide alt indexing
+## Author: ProfCraftLib Contributors
+## Version: 0.1.0
+## SavedVariables: ProfCraftLibDB
+## SavedVariablesPerCharacter: ProfCraftLibCharDB
+## X-Project-Repo: local/profcraftlib
+## X-Build-Flavor: Retail-Midnight
+## X-Build-Timestamp: 2026-02-09
+## X-Schema-Version: 1
+## X-Compat-MinInterface: 110000
+
+DataStore.lua
+IdResolver.lua
+ProfessionScanner.lua
+ProfCraftLib.lua
